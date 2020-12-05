@@ -41,17 +41,22 @@ Then you can choose how your armor will be called, and how many armor items will
 Well, if you want to hide some part of the player's model, write:
 ```
 	"visibility_parts": {
-		"head": true,
-		"body": true,
-		"right_arm": true,
-		"left_arm": true,
-		"right_leg": true,
-		"left_leg": true,
-		"head_wear": true,
-		"body_wear": true,
-		"right_arm_wear": true,
-		"left_arm_wear": true,
-		"right_leg_wear": true,
-		"left_leg_wear": true
+		"head": false,
+		"body": false,
+		"right_arm": false,
+		"left_arm": false,
+		"right_leg": false,
+		"left_leg": false,
+		"head_wear": false,
+		"body_wear": false,
+		"right_arm_wear": false,
+		"left_arm_wear": false,
+		"right_leg_wear": false,
+		"left_leg_wear": false
 	}
 ```
+And some options that u can use in Suits: 
+  `"equip": true` <- can player equip suit or not
+  `"itemGroup":` "combat" <- itemgroup for this armor
+  `"scale": 0.1` <- Scale of armor
+  `"combine": true` <- Can armor be combined with abilities
