@@ -57,6 +57,9 @@ Well, if you want to hide some part of the player's model, write:
 ```
 And some options that u can use in Suits: 
   `"equip": true` <- can player equip suit or not
-  `"itemGroup":` "combat" <- itemgroup for this armor
-  `"scale": 0.1` <- Scale of armor
+ 
+ `"itemGroup": "combat"` <- itemgroup for this armor
+ 
+ `"scale": 0.1` <- Scale of armor
+
   `"combine": true` <- Can armor be combined with abilities
