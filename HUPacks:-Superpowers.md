@@ -11,8 +11,8 @@ Every ability needs its own JSON object, so inside this list you can add another
 "abilities": {
    "ability_one": {
       "ability": "hugeneratorrex:breach" //You can only use abilities from mods (For example, Generator Rex)
-      "active": true // Our ability can be left as it is, or made always active
-      "hidden": true, // The ability is not visible in the gui
+      "active": true, // Our ability can be left as it is, or made always active
+      "hidden": true // The ability is not visible in the gui
    }
 }
 ```
