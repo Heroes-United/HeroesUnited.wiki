@@ -8,6 +8,7 @@ In order to create your suit you must go to the folder `data/yourpackname/husuit
 }
 ```
 This sets the type of your costume to the usual one, and type of suit can be changed to the one that adds the mod, for example, the generator rex adds `hugeneratorrex:white_knight`, and with the help of this type, new json settings are added for this suit.
+If you want a custom model for your suit use `heroesunited:gecko`, and put in `assets/<name_of_addon>/geo/` your generated model (with name `<name_of_suit>.geo.json`)
 
 **Then you can choose the material of your suit (iron by default):**
 ```
@@ -33,12 +34,12 @@ Then you can choose how your armor will be called, and how many armor items will
 ```
 	"slots": {
 		"head": "helmet",
-		"chest": "chestplayer",
+		"chest": "chestplate",
 		"legs": "leggings",
 		"feet": "boots"
 	}
 ```
-Well, if you want to hide some part of the player's model, write:
+Well, if you want to hide some part of the player's model, , write:
 ```
 	"visibility_parts": {
 		"head": false,
@@ -55,6 +56,14 @@ Well, if you want to hide some part of the player's model, write:
 		"left_leg_wear": false
 	}
 ```
+You can also add a body part to hide if you wear a specific part of your suit  like boots or the like.
+```
+		"head": {
+			"show": false,
+			"slot": "feet" 
+		}
+```
+
 And some options that u can use in Suits: 
   `"equip": true` <- can player equip suit or not
  
