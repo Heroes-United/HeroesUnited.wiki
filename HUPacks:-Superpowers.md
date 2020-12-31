@@ -18,6 +18,18 @@ Every ability needs its own JSON object, so inside this list you can add another
 }
 ```
 
+Abilities can be translated to other languages or only on english like:
+```
+			"title": {
+				"translate": "ban.abilities.wow.name" //For translation
+			},
+```
+```
+			"title": {
+				"text": "Wowo text" //For default text
+			},
+```
+
 Some abilities add's own data, so u should write it, for use this ability.
 For Attribute Modifier u should add :
 ```
